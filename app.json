@@ -1,0 +1,6 @@
+{
+	"name": "KPX",
+	"description": "A proxy based off of Scramjet.",
+	"repository": "https://github.com/s-krealk/Kpx-main",
+	"keywords": ["kpx", "scramjet", "proxy"]
+}
